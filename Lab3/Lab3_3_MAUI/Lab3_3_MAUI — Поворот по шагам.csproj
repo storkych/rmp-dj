@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <AssemblyName>Lab3_3_MAUI</AssemblyName>
+        <RootNamespace>Lab3_3_MAUI</RootNamespace>
+        <ApplicationTitle>ЛР 3 · Поворот по шагам</ApplicationTitle>
+        <ApplicationId>ru.rea.rmp.lab33maui</ApplicationId>
+    </PropertyGroup>
+    <ItemGroup>
+        <PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
+        <MauiImage Include="Resources/Images/*" />
+        <MauiIcon Include="Resources/AppIcon/appicon.svg" ForegroundFile="Resources/AppIcon/appiconfg.svg" Color="#315C71" />
+    </ItemGroup>
+</Project>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Lab2_4_MAUI.Page3"
+    Title="Тамарин"
+    IconImageSource="monkeyicon.png"
+    xmlns:local="clr-namespace:Lab2_4_MAUI">
+    <Grid RowDefinitions="Auto,*" RowSpacing="10" Padding="12">
+        <Label
+            Text="Басов М. М. · Грязнов Г. А. · Киреев Н. А. · 15.27Д-БИ05/25м"
+            TextColor="#162B3B"
+            BackgroundColor="#E1EDF5"
+            FontAttributes="Bold"
+            FontSize="16"
+            Padding="10,8" />
+        <StackLayout Padding="5, 25" Grid.Row="1">
+            <Label Text="Тамарин" FontAttributes="Bold" FontSize="20" HorizontalOptions="Center" />
+            <Image Source="tamarin.png" WidthRequest="200" HeightRequest="200" />
+            <StackLayout Padding="50, 10">
+                <StackLayout Orientation="Horizontal">
+                    <Label Text="Family:" HorizontalOptions="Fill" />
+                    <Label Text="Callitrichidae" FontAttributes="Bold" FontSize="15" />
+                </StackLayout>
+                <StackLayout Orientation="Horizontal">
+                    <Label Text="Subfamily:" HorizontalOptions="Fill" />
+                    <Label Text="Отсутствует" FontAttributes="Bold" FontSize="15" />
+                </StackLayout>
+                <StackLayout Orientation="Horizontal">
+                    <Label Text="Tribe:" HorizontalOptions="Fill" />
+                    <Label Text="Отсутствует" FontAttributes="Bold" FontSize="15" />
+                </StackLayout>
+                <StackLayout Orientation="Horizontal">
+                    <Label Text="Genus:" HorizontalOptions="Fill" />
+                    <Label Text="Saguinus" FontAttributes="Bold" FontSize="15" />
+                </StackLayout>
+            </StackLayout>
+        </StackLayout>
+    </Grid>
+</ContentPage>

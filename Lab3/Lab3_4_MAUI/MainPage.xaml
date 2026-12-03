@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Lab3_4_MAUI.MainPage"
+    BackgroundColor="#F4F2E9"
+    Title="Label Project">
+    <Grid RowDefinitions="Auto,*" RowSpacing="10" Padding="12">
+        <Label
+            Text="Басов М. М. · Грязнов Г. А. · Киреев Н. А. · 15.27Д-БИ05/25м"
+            TextColor="#162B3B"
+            BackgroundColor="#E1EDF5"
+            FontAttributes="Bold"
+            FontSize="16"
+            Padding="10,8" />
+        <ScrollView Grid.Row="1">
+            <StackLayout Padding="5,10">
+                <Label Padding="10" Text="Это текст с параметрами отображения по умолчанию" />
+                <Label
+                    Padding="10"
+                    FontSize="20"
+                    TextColor="#203243"
+                    Text="Стиль bold, интервал между буквами равен 5"
+                    FontAttributes="Bold"
+                    CharacterSpacing="5" />
+                <Label Padding="10" FontSize="20" TextColor="#203243" TextDecorations="Underline" Text="Текст с подчеркиванием" />
+                <Label Padding="10" FontSize="20" TextColor="#203243" TextDecorations="Strikethrough" Text="Перечеркнутый текст" />
+                <Label
+                    Padding="10"
+                    FontSize="30"
+                    TextColor="#203243"
+                    Text="Усечение текста в элементе управления Label"
+                    LineBreakMode="MiddleTruncation"
+                    MaxLines="2" />
+                <Label Padding="10">
+                    <Label.FormattedText>
+                        <FormattedString>
+                            <Span Text="Red Bold Text," TextColor="#A33050" FontAttributes="Bold" FontSize="18" />
+                            <Span Text="Default Text," TextColor="#945322" FontSize="20" />
+                            <Span Text="Italic small text" TextColor="#693B79" FontAttributes="Italic" FontSize="22" />
+                        </FormattedString>
+                    </Label.FormattedText>
+                </Label>
+                <Label
+                    Padding="10"
+                    LineBreakMode="WordWrap"
+                    TextColor="#203243"
+                    FontSize="20"
+                    Text="Чтобы нарисовать прямоугольник, необходимо создать объект Rectangle"
+                    LineHeight="1.5" />
+                <Label
+                    Padding="10"
+                    LineBreakMode="WordWrap"
+                    TextColor="#9A463F"
+                    FontSize="20"
+                    Text="Чтобы закрасить прямоугольник, необходимо использовать свойство Fill"
+                    LineHeight="2.5" />
+            </StackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>

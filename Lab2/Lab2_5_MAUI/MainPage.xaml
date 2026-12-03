@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:models="clr-namespace:Lab2_5_MAUI"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Lab2_5_MAUI.MainPage"
+    Title="Пример CarouselView"
+    x:DataType="viewmodels:AnimalsViewModel"
+    xmlns:viewmodels="clr-namespace:Lab2_5_MAUI">
+    <ContentPage.BindingContext>
+        <models:AnimalsViewModel />
+    </ContentPage.BindingContext>
+    <Grid RowDefinitions="Auto,*,Auto" RowSpacing="10" Padding="12">
+        <Label
+            Text="Басов М. М. · Грязнов Г. А. · Киреев Н. А. · 15.27Д-БИ05/25м"
+            TextColor="#162B3B"
+            BackgroundColor="#E1EDF5"
+            FontAttributes="Bold"
+            FontSize="16"
+            Padding="10,8" />
+        <CarouselView ItemsSource="{Binding Animals}" x:Name="animalsCarousel" Grid.Row="1">
+            <CarouselView.ItemTemplate>
+                <DataTemplate x:DataType="models:Animal">
+                    <StackLayout>
+                        <Border
+                            Stroke="DarkGray"
+                            StrokeThickness="5"
+                            StrokeShape="RoundRectangle 25"
+                            Margin="8,20"
+                            HeightRequest="360"
+                            HorizontalOptions="Center"
+                            VerticalOptions="Center"
+                            WidthRequest="330">
+                            <StackLayout BackgroundColor="Beige" Padding="0,30">
+                                <Label
+                                    Text="{Binding Name}"
+                                    TextColor="Black"
+                                    FontAttributes="Bold"
+                                    FontSize="20"
+                                    HorizontalOptions="Center"
+                                    HorizontalTextAlignment="Center" />
+                                <Image
+                                    Source="{Binding Foto}"
+                                    Aspect="AspectFit"
+                                    HeightRequest="180"
+                                    WidthRequest="180"
+                                    HorizontalOptions="Center" />
+                                <Label
+                                    Text="{Binding Location}"
+                                    TextColor="Black"
+                                    HorizontalOptions="Center"
+                                    FontSize="20"
+                                    FontAttributes="Bold"
+                                    HorizontalTextAlignment="Center" />
+                                <Label
+                                    Text="{Binding Details}"
+                                    TextColor="Black"
+                                    FontSize="20"
+                                    FontAttributes="Italic"
+                                    HorizontalOptions="Center"
+                                    HorizontalTextAlignment="Center" />
+                            </StackLayout>
+                        </Border>
+                    </StackLayout>
+                </DataTemplate>
+            </CarouselView.ItemTemplate>
+        </CarouselView>
+        <HorizontalStackLayout HorizontalOptions="Center" Spacing="10" Grid.Row="2">
+            <Button Text="Назад" Clicked="OnPrevious" />
+            <Button Text="Вперёд" Clicked="OnNext" />
+        </HorizontalStackLayout>
+    </Grid>
+</ContentPage>

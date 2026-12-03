@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Lab2_3_MAUI.Page3Xaml"
+             Title="Страница 3"
+             BackgroundColor="LightPink">
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="12" MaximumWidthRequest="420">
+            <Label Text="Басов М. М. · Грязнов Г. А. · Киреев Н. А. · 15.27Д-БИ05/25м" TextColor="#162B3B" BackgroundColor="#E1EDF5"
+                   FontAttributes="Bold" FontSize="16" Padding="10,8" />
+            <Button Text="Переход назад" Clicked="OnPreviousPageButtonClicked" BackgroundColor="Orange" TextColor="#203243" />
+            <Button Text="К начальной странице" Clicked="OnRootPageButtonClicked" BackgroundColor="LightGray" TextColor="#203243" />
+            <Button Text="Вставить страницу 2a" Clicked="OnInsertPageButtonClicked" BackgroundColor="LightGreen" TextColor="#203243" />
+            <Button Text="Удалить страницу 2" Clicked="OnRemovePageButtonClicked" BackgroundColor="Lavender" TextColor="#203243" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

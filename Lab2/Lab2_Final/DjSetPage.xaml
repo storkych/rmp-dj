@@ -1,0 +1,28 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:Lab2_Final"
+             x:Class="Lab2_Final.DjSetPage"
+             x:DataType="local:DjSet"
+             Title="{Binding Name}"
+             BackgroundColor="#F2EDF8">
+    <ContentPage.Resources>
+        <Style TargetType="Button">
+            <Setter Property="BackgroundColor" Value="#5C3C88" />
+            <Setter Property="TextColor" Value="White" />
+        </Style>
+    </ContentPage.Resources>
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="16" MaximumWidthRequest="540">
+            <Label Text="Басов М. М. · Грязнов Г. А. · Киреев Н. А. · 15.27Д-БИ05/25м" FontAttributes="Bold" FontSize="16"
+                   TextColor="#2B1B48" />
+            <Grid RowDefinitions="Auto,Auto,Auto,Auto" RowSpacing="12">
+                <Label Text="{Binding Name}" FontSize="27" FontAttributes="Bold"
+                       TextColor="#2B1B48" />
+                <Image Grid.Row="1" Source="{Binding Cover}" HeightRequest="240" Aspect="AspectFit" />
+                <Label Grid.Row="2" Text="{Binding Details}" FontSize="18" TextColor="#2B1B48" />
+                <Label Grid.Row="3" Text="{Binding Description}" TextColor="#2B1B48" />
+            </Grid>
+            <Button Text="К списку сетов" Clicked="GoBack" HorizontalOptions="Start" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

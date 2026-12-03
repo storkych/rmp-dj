@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <AssemblyName>Lab1_Final</AssemblyName>
+        <RootNamespace>Lab1_Final</RootNamespace>
+        <ApplicationTitle>ЛР 1 · Афиша DJ-сета</ApplicationTitle>
+        <ApplicationId>ru.rea.rmp.lab1final</ApplicationId>
+    </PropertyGroup>
+    <ItemGroup>
+        <PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
+        <MauiImage Include="Resources/Images/*" />
+        <MauiIcon Include="Resources/AppIcon/appicon.svg" ForegroundFile="Resources/AppIcon/appiconfg.svg" Color="#315C71" />
+    </ItemGroup>
+</Project>

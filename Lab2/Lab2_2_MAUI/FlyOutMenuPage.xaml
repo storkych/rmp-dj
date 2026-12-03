@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:local="clr-namespace:Lab2_2_MAUI"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Lab2_2_MAUI.FlyOutMenuPage"
+    Padding="0,40,0,0"
+    BackgroundColor="#473039"
+    IconImageSource="hamburger.png"
+    Title="Записная книжка">
+    <Grid RowDefinitions="Auto,*" RowSpacing="10" Padding="12">
+        <Label
+            Text="Басов М. М. · Грязнов Г. А. · Киреев Н. А. · 15.27Д-БИ05/25м"
+            TextColor="#162B3B"
+            BackgroundColor="#E1EDF5"
+            FontAttributes="Bold"
+            FontSize="16"
+            Padding="10,8" />
+        <Grid Grid.Row="1">
+            <CollectionView x:Name="collectionView" SelectionMode="Single">
+                <CollectionView.ItemsSource>
+                    <x:Array Type="{x:Type local:FlyOutPageItem}">
+                        <local:FlyOutPageItem Title="Контакты" IconSource="contacts.png" TargetType="{x:Type local:ContactsPage}" />
+                        <local:FlyOutPageItem Title="Задачи" IconSource="todo.png" TargetType="{x:Type local:TodoListPage}" />
+                        <local:FlyOutPageItem
+                            Title="Напоминания"
+                            IconSource="reminders.png"
+                            TargetType="{x:Type local:ReminderPage}" />
+                    </x:Array>
+                </CollectionView.ItemsSource>
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="local:FlyOutPageItem">
+                        <Grid Padding="5,10" ColumnSpacing="8">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="30" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Image Source="{Binding IconSource}" />
+                            <Label TextColor="White" Grid.Column="1" Text="{Binding Title}" />
+                        </Grid>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </Grid>
+    </Grid>
+</ContentPage>

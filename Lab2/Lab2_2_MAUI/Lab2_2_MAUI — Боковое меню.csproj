@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <AssemblyName>Lab2_2_MAUI</AssemblyName>
+        <RootNamespace>Lab2_2_MAUI</RootNamespace>
+        <ApplicationTitle>ЛР 2 · Меню FlyoutPage</ApplicationTitle>
+        <ApplicationId>ru.rea.rmp.lab22maui</ApplicationId>
+    </PropertyGroup>
+    <ItemGroup>
+        <PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
+        <MauiImage Include="Resources/Images/*" />
+        <MauiIcon Include="Resources/AppIcon/appicon.svg" ForegroundFile="Resources/AppIcon/appiconfg.svg" Color="#315C71" />
+    </ItemGroup>
+</Project>

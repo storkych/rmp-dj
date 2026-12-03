@@ -1,0 +1,32 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Lab2_Final.MainPage"
+             Title="Каталог DJ-сетов"
+             BackgroundColor="#F2EDF8">
+    <ContentPage.Resources>
+        <Style TargetType="Button">
+            <Setter Property="BackgroundColor" Value="#5C3C88" />
+            <Setter Property="TextColor" Value="White" />
+        </Style>
+    </ContentPage.Resources>
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="18" MaximumWidthRequest="540">
+            <Label Text="Басов М. М. · Грязнов Г. А. · Киреев Н. А. · 15.27Д-БИ05/25м" FontAttributes="Bold" FontSize="16"
+                   TextColor="#2B1B48" />
+            <Label Text="Каталог DJ-сетов" FontSize="28" FontAttributes="Bold"
+                   TextColor="#2B1B48" />
+            <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto,Auto" ColumnSpacing="12" RowSpacing="12">
+                <Button Text="Night Drive"
+                        Clicked="OpenSet" CommandParameter="night_drive" />
+                <Button Grid.Column="1" Text="Warehouse"
+                        Clicked="OpenSet" CommandParameter="warehouse" />
+                <Button Grid.Row="1" Text="Friday Vinyl"
+                        Clicked="OpenSet" CommandParameter="friday_vinyl" />
+                <Button Grid.Row="1" Grid.Column="1" Text="City Breaks"
+                        Clicked="OpenSet" CommandParameter="city_breaks" />
+                <Button Grid.Row="2" Grid.ColumnSpan="2" Text="Last Train"
+                        Clicked="OpenSet" CommandParameter="last_train" />
+            </Grid>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,35 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Lab1_Final.MainPage"
+             Title="Афиша DJ-сета"
+             BackgroundColor="#F2EDF8">
+    <ContentPage.Resources>
+        <Color x:Key="Ink">#2B1B48</Color>
+        <Color x:Key="Surface">White</Color>
+    </ContentPage.Resources>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="16" MaximumWidthRequest="540">
+            <Label Text="Басов М. М. · Грязнов Г. А. · Киреев Н. А. · 15.27Д-БИ05/25м" TextColor="{StaticResource Ink}"
+                   FontAttributes="Bold" FontSize="16" />
+            <Label Text="Афиша DJ-сета" FontSize="26" FontAttributes="Bold"
+                   TextColor="{StaticResource Ink}" />
+            <Entry x:Name="setNameEntry" Text="Friday Vinyl" Placeholder="Название сета"
+                   TextColor="{StaticResource Ink}" BackgroundColor="{StaticResource Surface}" />
+            <Label Text="Размер заголовка" TextColor="{StaticResource Ink}" />
+            <Grid ColumnDefinitions="*,50" ColumnSpacing="10">
+                <Slider x:Name="sizeSlider" Minimum="14" Maximum="38" Value="24" />
+                <Label Grid.Column="1" VerticalOptions="Center" TextColor="{StaticResource Ink}"
+                       Text="{Binding Source={x:Reference sizeSlider}, Path=Value, StringFormat='{0:F0}'}" />
+            </Grid>
+            <Border BackgroundColor="{StaticResource Surface}" Stroke="#CEBDE8" Padding="18">
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="DJ-сет" TextColor="#6A438D" FontAttributes="Bold" />
+                    <Label Text="{Binding Source={x:Reference setNameEntry}, Path=Text}"
+                           FontSize="{Binding Source={x:Reference sizeSlider}, Path=Value}"
+                           TextColor="{StaticResource Ink}" />
+                </VerticalStackLayout>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

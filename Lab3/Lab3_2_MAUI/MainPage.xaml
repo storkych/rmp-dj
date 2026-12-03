@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Lab3_2_MAUI.MainPage"
+    Title="RadioButton Project"
+    BackgroundColor="#E9F1F6">
+    <Grid RowDefinitions="Auto,*" RowSpacing="10" Padding="12">
+        <Label
+            Text="Басов М. М. · Грязнов Г. А. · Киреев Н. А. · 15.27Д-БИ05/25м"
+            TextColor="#162B3B"
+            BackgroundColor="#E1EDF5"
+            FontAttributes="Bold"
+            FontSize="16"
+            Padding="10,8" />
+        <ScrollView Grid.Row="1">
+            <StackLayout Margin="10">
+                <Label
+                    Text="Работа с RadioButton"
+                    TextColor="#203243"
+                    FontSize="50"
+                    FontAttributes="Bold"
+                    HorizontalOptions="Center" />
+                <Label Text="Какой Ваш любимый цвет?" FontAttributes="Bold" FontSize="20" TextColor="#684633" />
+                <RadioButton
+                    Content="Red"
+                    FontSize="16"
+                    FontAttributes="Bold"
+                    TextColor="#A33050"
+                    GroupName="colors"
+                    CheckedChanged="OnColorChanged" />
+                <RadioButton
+                    Content="Green"
+                    FontSize="16"
+                    FontAttributes="Bold"
+                    TextColor="#246743"
+                    GroupName="colors"
+                    CheckedChanged="OnColorChanged" />
+                <RadioButton
+                    Content="Blue"
+                    FontSize="16"
+                    FontAttributes="Bold"
+                    TextColor="#275787"
+                    GroupName="colors"
+                    CheckedChanged="OnColorChanged" />
+                <RadioButton TextColor="#203243" Content="Other" FontSize="16" FontAttributes="Bold" GroupName="colors" CheckedChanged="OnColorChanged" />
+                <Label x:Name="colorLabel" FontSize="20" FontAttributes="Bold" TextColor="#684633" Text="Ваш любимый цвет:" />
+                <Label Text="Какой Ваш любимый фрукт?" FontAttributes="Bold" FontSize="20" TextColor="#683B73" />
+                <RadioButton TextColor="#203243" Content="Apple" FontSize="16" FontAttributes="Bold" GroupName="fruits" CheckedChanged="OnFruitChanged" />
+                <RadioButton TextColor="#203243"
+                    Content="Banana"
+                    FontSize="16"
+                    FontAttributes="Bold"
+                    GroupName="fruits"
+                    CheckedChanged="OnFruitChanged" />
+                <RadioButton TextColor="#203243"
+                    Content="Pineapple"
+                    FontSize="16"
+                    FontAttributes="Bold"
+                    GroupName="fruits"
+                    CheckedChanged="OnFruitChanged" />
+                <RadioButton TextColor="#203243" Content="Other" FontSize="16" FontAttributes="Bold" GroupName="fruits" CheckedChanged="OnFruitChanged" />
+                <Label x:Name="fruitLabel" FontAttributes="Bold" FontSize="20" TextColor="#683B73" Text="Ваш любимый фрукт:" />
+            </StackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>

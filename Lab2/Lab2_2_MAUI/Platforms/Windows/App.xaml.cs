@@ -1,0 +1,12 @@
+namespace Lab2_2_MAUI.WinUI;
+
+public partial class App : MauiWinUIApplication
+{
+    public App()
+    {
+        RequestedTheme = Microsoft.UI.Xaml.ApplicationTheme.Light;
+        InitializeComponent();
+    }
+
+    protected override MauiApp CreateMauiApp() => MauiProgram.CreateMauiApp();
+}

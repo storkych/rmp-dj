@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <AssemblyName>Lab1_2_MAUI_XAML</AssemblyName>
+        <RootNamespace>Lab1_2_MAUI_XAML</RootNamespace>
+        <ApplicationTitle>ЛР 1 · Часы</ApplicationTitle>
+        <ApplicationId>ru.rea.rmp.lab12mauixaml</ApplicationId>
+    </PropertyGroup>
+    <ItemGroup>
+        <PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
+        <MauiImage Include="Resources/Images/*" />
+        <MauiIcon Include="Resources/AppIcon/appicon.svg" ForegroundFile="Resources/AppIcon/appiconfg.svg" Color="#315C71" />
+    </ItemGroup>
+</Project>

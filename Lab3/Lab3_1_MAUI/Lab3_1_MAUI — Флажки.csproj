@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <AssemblyName>Lab3_1_MAUI</AssemblyName>
+        <RootNamespace>Lab3_1_MAUI</RootNamespace>
+        <ApplicationTitle>ЛР 3 · Флажки и оформление текста</ApplicationTitle>
+        <ApplicationId>ru.rea.rmp.lab31maui</ApplicationId>
+    </PropertyGroup>
+    <ItemGroup>
+        <PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
+        <MauiImage Include="Resources/Images/*" />
+        <MauiIcon Include="Resources/AppIcon/appicon.svg" ForegroundFile="Resources/AppIcon/appiconfg.svg" Color="#315C71" />
+    </ItemGroup>
+</Project>

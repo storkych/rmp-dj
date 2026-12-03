@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Lab3_3_MAUI.MainPage"
+    BackgroundColor="#E9F1F6"
+    Title="Stepper Project">
+    <Grid RowDefinitions="Auto,*" RowSpacing="10" Padding="12">
+        <Label
+            Text="Басов М. М. · Грязнов Г. А. · Киреев Н. А. · 15.27Д-БИ05/25м"
+            TextColor="#162B3B"
+            BackgroundColor="#E1EDF5"
+            FontAttributes="Bold"
+            FontSize="16"
+            Padding="10,8" />
+        <StackLayout Margin="20" Grid.Row="1">
+            <Label
+                Text="Вращение текста"
+                Rotation="{Binding Source={x:Reference step}, Path=Value}"
+                FontSize="20"
+                BackgroundColor="#A33050"
+                TextColor="#FDF2CA"
+                WidthRequest="200"
+                HeightRequest="50"
+                VerticalTextAlignment="Center"
+                HorizontalTextAlignment="Center"
+                HorizontalOptions="Center"
+                VerticalOptions="Center"
+                FontAttributes="Bold" />
+            <Stepper x:Name="step" Maximum="360" Increment="30" HorizontalOptions="Center" VerticalOptions="Center" />
+            <Label
+                Text="{Binding Source={x:Reference step}, Path=Value, StringFormat='Значение свойства Value равно {0:F0}'}"
+                FontSize="20"
+                TextColor="#203243"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                VerticalOptions="Center" />
+        </StackLayout>
+    </Grid>
+</ContentPage>
