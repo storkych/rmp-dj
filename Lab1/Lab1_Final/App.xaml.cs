@@ -9,6 +9,6 @@ public class App : Application
 
     protected override Window CreateWindow(IActivationState? activationState)
     {
-        return new Window(new MainPage()) { Title = "ЛР 1 · Настройка карточки" };
+        return new Window(new MainPage()) { Title = "ЛР 1 · Афиша DJ-сета" };
     }
 }
