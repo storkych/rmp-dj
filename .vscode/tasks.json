@@ -8,7 +8,7 @@
       "args": [
         "run",
         "--project",
-        "Lab1/Lab1_Final/Lab1_Final — Афиша DJ-сета.csproj"
+        "Lab1/Lab1_Final/Lab1_Final.csproj"
       ],
       "options": {
         "cwd": "${workspaceFolder}"
@@ -22,7 +22,7 @@
       "args": [
         "run",
         "--project",
-        "Lab2/Lab2_Final/Lab2_Final — Каталог DJ-сетов.csproj"
+        "Lab2/Lab2_Final/Lab2_Final.csproj"
       ],
       "options": {
         "cwd": "${workspaceFolder}"
@@ -64,28 +64,28 @@
       "type": "pickString",
       "description": "Выбери проект",
       "options": [
-        "Lab1/Lab1_1_MAUI_XAML/Lab1_1_MAUI_XAML — Цветные клетки.csproj",
-        "Lab1/Lab1_2_MAUI_XAML/Lab1_2_MAUI_XAML — Часы.csproj",
-        "Lab1/Lab1_3_MAUI_XAML/Lab1_3_MAUI_XAML — Сетка.csproj",
-        "Lab1/Lab1_4_MAUI_XAML/Lab1_4_MAUI_XAML — Клавиатура.csproj",
-        "Lab1/Lab1_5_MAUI_XAML/Lab1_5_MAUI_XAML — Список цветов.csproj",
-        "Lab1/Lab1_6_MAUI_XAML/Lab1_6_MAUI_XAML — Дата запуска.csproj",
-        "Lab1/Lab1_7_MAUI_XAML/Lab1_7_MAUI_XAML — Слайдеры и поворот.csproj",
-        "Lab1/Lab1_Final/Lab1_Final — Афиша DJ-сета.csproj",
-        "Lab2/Lab2_1_MAUI/Lab2_1_MAUI — Фото рыси.csproj",
-        "Lab2/Lab2_2_MAUI/Lab2_2_MAUI — Боковое меню.csproj",
-        "Lab2/Lab2_3_MAUI/Lab2_3_MAUI — Переходы между экранами.csproj",
-        "Lab2/Lab2_4_MAUI/Lab2_4_MAUI — Вкладки.csproj",
-        "Lab2/Lab2_5_MAUI/Lab2_5_MAUI — Карусель животных.csproj",
-        "Lab2/Lab2_6_MAUI/Lab2_6_MAUI — Профиль.csproj",
-        "Lab2/Lab2_7_MAUI/Lab2_7_MAUI — Прокрутка списка.csproj",
-        "Lab2/Lab2_Final/Lab2_Final — Каталог DJ-сетов.csproj",
-        "Lab3/Lab3_1_MAUI/Lab3_1_MAUI — Флажки.csproj",
-        "Lab3/Lab3_2_MAUI/Lab3_2_MAUI — Цвет и фрукт.csproj",
-        "Lab3/Lab3_3_MAUI/Lab3_3_MAUI — Поворот по шагам.csproj",
-        "Lab3/Lab3_4_MAUI/Lab3_4_MAUI — Оформление текста.csproj",
-        "Lab3/Lab3_5_MAUI/Lab3_5_MAUI — Настройка кнопки.csproj",
-        "Lab3/Lab3_6_MAUI/Lab3_6_MAUI — Карточки преподавателей.csproj"
+        "Lab1/Lab1_1_MAUI_XAML/Lab1_1_MAUI_XAML.csproj",
+        "Lab1/Lab1_2_MAUI_XAML/Lab1_2_MAUI_XAML.csproj",
+        "Lab1/Lab1_3_MAUI_XAML/Lab1_3_MAUI_XAML.csproj",
+        "Lab1/Lab1_4_MAUI_XAML/Lab1_4_MAUI_XAML.csproj",
+        "Lab1/Lab1_5_MAUI_XAML/Lab1_5_MAUI_XAML.csproj",
+        "Lab1/Lab1_6_MAUI_XAML/Lab1_6_MAUI_XAML.csproj",
+        "Lab1/Lab1_7_MAUI_XAML/Lab1_7_MAUI_XAML.csproj",
+        "Lab1/Lab1_Final/Lab1_Final.csproj",
+        "Lab2/Lab2_1_MAUI/Lab2_1_MAUI.csproj",
+        "Lab2/Lab2_2_MAUI/Lab2_2_MAUI.csproj",
+        "Lab2/Lab2_3_MAUI/Lab2_3_MAUI.csproj",
+        "Lab2/Lab2_4_MAUI/Lab2_4_MAUI.csproj",
+        "Lab2/Lab2_5_MAUI/Lab2_5_MAUI.csproj",
+        "Lab2/Lab2_6_MAUI/Lab2_6_MAUI.csproj",
+        "Lab2/Lab2_7_MAUI/Lab2_7_MAUI.csproj",
+        "Lab2/Lab2_Final/Lab2_Final.csproj",
+        "Lab3/Lab3_1_MAUI/Lab3_1_MAUI.csproj",
+        "Lab3/Lab3_2_MAUI/Lab3_2_MAUI.csproj",
+        "Lab3/Lab3_3_MAUI/Lab3_3_MAUI.csproj",
+        "Lab3/Lab3_4_MAUI/Lab3_4_MAUI.csproj",
+        "Lab3/Lab3_5_MAUI/Lab3_5_MAUI.csproj",
+        "Lab3/Lab3_6_MAUI/Lab3_6_MAUI.csproj"
       ]
     }
   ]
